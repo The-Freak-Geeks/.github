@@ -5,10 +5,10 @@ We're **The Freak Geeks** (TFG), builders from Nashik, India. Everything we do s
 ## Three streams, and where each one stands
 
 | Stream | Status | What it is |
-|---|---|---|
-| ◆ **Tech** | Built, launching soon | Software Indian businesses can run on |
-| ✚ **Social** | Planned | A non-profit arm, for work that should be given, not sold. It starts once it's registered |
-| ✺ **Green energy** | Exploring | Cleaner, cheaper power: how it's stored and how it's harvested |
+|:---|:---|:---|
+| **Tech** | Built | Software Indian businesses can run on, launching soon |
+| **Social** | Planned | A non-profit arm, once registered, for work given, not sold |
+| **Green&nbsp;energy** | Exploring | Cleaner, cheaper power: how it's stored and harvested |
 
 ## What we're building
 
